@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 ls -1 fastlane/metadata/android/en-US/changelogs | sort -h | tail -n 3
-read -p "Version? " version
+read -p "Version? (1.x.x) " version
 echo $version
 oldVersionCode=$( grep versionCode android/app/build.gradle | grep -ohE "[0-9]+" )
 scripts/update-app-version.py --version $version
@@ -19,9 +19,10 @@ for lang_dir in fastlane/metadata/android/* ; do
   langAndroid=$(basename $lang_dir)
   if [[ $langAndroid != en-* ]] && [[ $langAndroid != *.txt ]] ; then
     langIOS=$langAndroid
+    [[ $langAndroid == hu-HU ]] && langIOS=hu
     [[ $langAndroid == it-IT ]] && langIOS=it
-    [[ $langAndroid == tr-TR ]] && langIOS=tr
     [[ $langAndroid == sv-SE ]] && langIOS=sv
+    [[ $langAndroid == tr-TR ]] && langIOS=tr
     [[ $langAndroid == zh-TW ]] && langIOS=zh-Hant
     [[ $langAndroid == zh-CN ]] && langIOS=zh-Hans
 

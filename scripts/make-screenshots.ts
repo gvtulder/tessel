@@ -57,7 +57,7 @@ for (const [langCode, langDir] of [
     for (const [name, width, height, scaleFactor] of [
         ["IPHONE_67", 1290, 2796, 2],
         ["IPHONE_65", 1284, 2778, 2],
-        // ["IPHONE_63", 1206, 2622, 2],
+        ["IPHONE_61", 1206, 2622, 2],
         ["IPHONE_58", 1170, 2532, 2],
         ["IPHONE_55", 1242, 2208, 2],
         ["IPHONE_47", 750, 1334, 1],
@@ -66,7 +66,7 @@ for (const [langCode, langDir] of [
         ["IPAD_10_5", 2224, 1668, 2],
         ["IPAD_11", 2388, 1668, 2],
         ["IPAD_PRO", 2732, 2048, 2],
-        ["IPAD_PRO_3GEN_129", 2732, 2048, 2],
+        // ["IPAD_PRO_3GEN_129", 2732, 2048, 2],
     ] as [string, number, number, number][]) {
         sizes.push({
             name: name,
@@ -90,7 +90,7 @@ for (const [langCode, langDir] of [
     ["es", "es-ES"],
     ["fr", "fr-FR"],
     ["gl", "gl-ES"],
-    ["hu", "hu"],
+    ["hu", "hu-HU"],
     ["it", "it-IT"],
     ["nl", "nl-NL"],
     ["pt-BR", "pt-BR"],

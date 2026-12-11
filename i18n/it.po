@@ -1,5 +1,5 @@
 msgid ""
-msgstr "PO-Revision-Date: 2026-12-10 21:46+0000\nLast-Translator: Gijs van Tulder <gvtulder@users.noreply.hosted.weblate.org>\nLanguage-Team: Italian <https://hosted.weblate.org/projects/tessel/game/it/>\nLanguage: it\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
+msgstr "PO-Revision-Date: 2026-12-11 00:38+0000\nLast-Translator: Gijs van Tulder <gvtulder@users.noreply.hosted.weblate.org>\nLanguage-Team: Italian <https://hosted.weblate.org/projects/tessel/game/it/>\nLanguage: it\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
 
 #. js-lingui-explicit-id
 #: src/grid/atlas/AmmannBeenkerAtlas.ts:11
@@ -9,7 +9,7 @@ msgstr "Ammann-Beenker"
 #. js-lingui-explicit-id
 #: src/grid/atlas/AmmannBeenkerAtlas.ts:15
 msgid "atlas.AmmannBeenkerAtlas.tilingName"
-msgstr "Ammann-Beenker tiling"
+msgstr "Motivo Ammann-Beenker"
 
 #. js-lingui-explicit-id
 #: src/grid/atlas/CairoAtlas.ts:11
@@ -249,9 +249,8 @@ msgstr "Annulla"
 #. js-lingui-explicit-id
 #. placeholder {0}: colors.length
 #: src/ui/setup/ColorsOption.ts:18
-#, fuzzy
 msgid "ui.settings.ColorsOption.title"
-msgstr "{0, plural, =1 {One color} =2 {Two colors} =3 {Three colors} =4 {Four colors} =5 {Five colors} =6 {Six colors} other {# colors}}"
+msgstr "{0, plural, =1 {Un colore} =2 {Due colori} =3 {Tre colori} =4 {Quattro colori} =5 {Cinque colori} =6 {Sei colori} other {# colori}}"
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:134
@@ -346,9 +345,8 @@ msgstr "Tutte le combinazioni di colore"
 #. js-lingui-explicit-id
 #. placeholder {0}: colorPattern.numColors
 #: src/ui/setup/SegmentsOption.ts:66
-#, fuzzy
 msgid "ui.setup.SegmentsOption.number"
-msgstr "{0, plural, =1 {One color per tile} =2 {Two colors per tile} =3 {Three colors per tile} =4 {Four colors per tile} =5 {Five colors per tile} =6 {Six colors per tile} other {# colors per tile}}"
+msgstr "{0, plural, =1 {Un colore per tessera} =2 {Due colori per tessera} =3 {Tre colori per tessera} =4 {Quattro colori per tessera} =5 {Cinque colori per tessera} =6 {Sei colori per tessera} other {# colori per tessera}}"
 
 #. js-lingui-explicit-id
 #: src/ui/setup/SegmentsOption.ts:61
@@ -447,15 +445,13 @@ msgstr "Triangoli"
 
 #. js-lingui-explicit-id
 #: src/ui/statistics/StatisticsDisplay.ts:213
-#, fuzzy
 msgid "ui.statistics.headings.ShapeCompleted"
-msgstr "{value, plural, one {You have formed one shape.} other {You have formed # shapes.}}"
+msgstr "{value, plural, one {Hai formato una forma.} other {Hai formato # forme.}}"
 
 #. js-lingui-explicit-id
 #: src/ui/statistics/StatisticsDisplay.ts:250
-#, fuzzy
 msgid "ui.statistics.headings.TilePlaced"
-msgstr "{value, plural, one {You have placed one tile.} other {You have placed # tiles.}}"
+msgstr "{value, plural, one {Hai posizionato una tessera.} other {Hai posizionato # tessere.}}"
 
 #. js-lingui-explicit-id
 #: src/ui/statistics/StatisticsDisplay.ts:57
@@ -499,6 +495,5 @@ msgstr "Mostra segnaposto"
 
 #. js-lingui-explicit-id
 #: src/ui/shared/toggles.ts:60
-#, fuzzy
 msgid "ui.toggles.snap"
-msgstr "Snap"
+msgstr "Aggancio"

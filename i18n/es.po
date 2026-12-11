@@ -1,5 +1,5 @@
 msgid ""
-msgstr "PO-Revision-Date: 2026-12-10 21:46+0000\nLast-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\nLanguage-Team: Spanish <https://hosted.weblate.org/projects/tessel/game/es/>\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
+msgstr "PO-Revision-Date: 2026-12-11 00:38+0000\nLast-Translator: Gijs van Tulder <gvtulder@users.noreply.hosted.weblate.org>\nLanguage-Team: Spanish <https://hosted.weblate.org/projects/tessel/game/es/>\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
 
 #. js-lingui-explicit-id
 #: src/grid/rules/DifferentEdgeColorsRuleSet.ts:18
@@ -453,15 +453,13 @@ msgstr "¿Tienes alguna idea que compartir? <a href=\"{email}\">Envíame un corr
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:165
-#, fuzzy
 msgid "ui.settings.about.reviewPromptApple"
-msgstr "¿Estás disfrutando del juego? <a href=\"{url}\">Deja una reseña en la App Store</a> o <a href=\"{share}\">comparte el juego con otros</a>."
+msgstr "¿Estás disfrutando del juego? <a href=\"{url}\">Deja una reseña</a> en la App Store o <a href=\"{share}\">comparte el juego con otros</a>."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:155
-#, fuzzy
 msgid "ui.settings.about.reviewPromptGoogle"
-msgstr "¿Estás disfrutando del juego? <a href=\"{url}\">Deja una reseña en Google Play Store</a> o <a href=\"{share}\">comparte el juego con otros</a>."
+msgstr "¿Estás disfrutando del juego? <a href=\"{url}\">Deja una reseña</a> en Google Play Store o <a href=\"{share}\">comparte el juego con otros</a>."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:137
@@ -487,3 +485,15 @@ msgstr "Visita <a href=\"{weblate}\">Weblate</a> para ayudar con la traducción.
 #: src/ui/settings/SettingsDisplay.ts:207
 msgid "ui.settings.version"
 msgstr "Versión {version}."
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:192
+#: src/ui/game/GameDisplay.ts:199
+msgid "ui.menu.redoButton"
+msgstr "Rehacer"
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:173
+#: src/ui/game/GameDisplay.ts:180
+msgid "ui.menu.undoButton"
+msgstr "Deshacer"

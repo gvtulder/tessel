@@ -1,2 +1,2 @@
 msgid ""
-msgstr "X-Generator: Weblate 2026.12.2.dev0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-10 21:46+0000\nLast-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\nLanguage-Team: Greek <https://hosted.weblate.org/projects/tessel/game/el/>\nLanguage: el\nPlural-Forms: nplurals=2; plural=n != 1;\n"
+msgstr "X-Generator: Weblate 2026.12.2.dev0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-10 23:21+0000\nLast-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\nLanguage-Team: Greek <https://hosted.weblate.org/projects/tessel/game/el/>\nLanguage: el\nPlural-Forms: nplurals=2; plural=n != 1;\n"

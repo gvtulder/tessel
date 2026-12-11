@@ -1,5 +1,5 @@
 msgid ""
-msgstr "PO-Revision-Date: 2026-12-10 21:46+0000\nLast-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\nLanguage-Team: Turkish <https://hosted.weblate.org/projects/tessel/game/tr/>\nLanguage: tr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
+msgstr "PO-Revision-Date: 2026-12-11 00:38+0000\nLast-Translator: Gijs van Tulder <gvtulder@users.noreply.hosted.weblate.org>\nLanguage-Team: Turkish <https://hosted.weblate.org/projects/tessel/game/tr/>\nLanguage: tr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
 
 #. js-lingui-explicit-id
 #: src/grid/atlas/AmmannBeenkerAtlas.ts:11
@@ -426,7 +426,6 @@ msgstr "Tessel, <a href=\"{url}\">Gijs van Tulder</a>'ın bir oyunudur."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:177
-#, fuzzy
 msgid "ui.settings.about.feedbackPrompt"
 msgstr "Oyunun tadını çıkar. Paylaşacak bir fikrin mi var? <a href=\"{email}\">e-Posta gönder</a> veya <a href=\"{github}\">GitHub üzerinden ilet</a>."
 
@@ -452,24 +451,52 @@ msgstr "Sürüm {version}."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:128
-#, fuzzy
 msgid "ui.settings.description.highscore"
 msgstr "En yüksek skoru göster"
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:165
-#, fuzzy
 msgid "ui.settings.about.reviewPromptApple"
 msgstr "Oyun keyfini mi çıkarıyorsunuz? <a href=\"{url}\">App Store'da inceleme bırak</a> veya <a href=\"{share}\">diğerleriyle oyunu paylaş</a>."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:155
-#, fuzzy
 msgid "ui.settings.about.reviewPromptGoogle"
 msgstr "Oyun keyfini mi çıkarıyorsunuz? <a href=\"{url}\">Google Play Store'da inceleme bırak</a> veya <a href=\"{share}\">diğerleriyle oyunu paylaş</a>."
 
 #. js-lingui-explicit-id
 #: src/ui/settings/SettingsDisplay.ts:199
-#, fuzzy
 msgid "ui.settings.opensource.weblate"
 msgstr "Çeviriye yardımcı olmak için <a href=\"{weblate}\">Weblate</a> ziyaret edin."
+
+#. js-lingui-explicit-id
+#: src/ui/settings/SettingsDisplay.ts:91
+msgid "ui.settings.group.gameSettings"
+msgstr "Oyun ayarları"
+
+#. js-lingui-explicit-id
+#: src/ui/shared/toggles.ts:67
+msgid "ui.toggles.highscore"
+msgstr "En yüksek skoru göster"
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:161
+msgid "ui.menu.addMoreTilesButton"
+msgstr "Daha fazla karo"
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:192
+#: src/ui/game/GameDisplay.ts:199
+msgid "ui.menu.redoButton"
+msgstr "Yinele"
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:153
+msgid "ui.menu.refreshTilesButton"
+msgstr "Karoları karıştır"
+
+#. js-lingui-explicit-id
+#: src/ui/game/GameDisplay.ts:173
+#: src/ui/game/GameDisplay.ts:180
+msgid "ui.menu.undoButton"
+msgstr "Geri al"
